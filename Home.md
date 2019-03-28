@@ -22,11 +22,10 @@ Infix regular expressions are easy for us to understand but it takes a while for
 The same infix regular expression converted to postfix would look like “**ab.c*.**”. This way is easier for the computer to understand and will be to use this postfix regular expression way faster than an infix regular expression.
 
 ## The approach I took:
-•       I started off by coding up the shunting yard algorithm [1] to convert an infix regular expression to a postfix 
-        regular expression.
-•	After that I build small NFA’s to deal with parts of the regular expression given.
-•	Used the small NFA’s to build a big NFA.
-•	Used the matching algorithm using the big NFA I had created previously.
+* I started off by coding up the shunting yard algorithm [1] to convert an infix regular expression to a postfix regular expression.
+* After that I build small NFA’s to deal with parts of the regular expression given.
+* Used the small NFA’s to build a big NFA.
+* Used the matching algorithm using the big NFA I had created previously.
 
 ## REFERENCES
 [1] https://web.microsoftstream.com/video/cfc9f4a2-d34f-4cde-afba-063797493a90
